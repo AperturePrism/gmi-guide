@@ -2,6 +2,28 @@
 
 欢迎来到精神疾病指南！这是一个全面的精神健康百科全书，旨在帮助人们了解常见的精神疾病，包括症状识别、严重程度分级和治疗方法。
 
+## 快速入口
+
+<div class="grid cards" markdown>
+
+-   :material-book-open-page-variant: **疾病介绍**  
+    常见精神疾病的症状与分级  
+    [前往](depression.md)
+
+-   :material-pill: **用药指导**  
+    药物分类、用法用量与安全监测  
+    [前往](medications/index.md)
+
+-   :material-hospital-building: **治疗方法**  
+    心理治疗、物理治疗与综合管理  
+    [前往](treatment-methods/index.md)
+
+-   :material-alert-decagram: **紧急帮助**  
+    需要立即协助？查看紧急应对指南  
+    [前往](#紧急情况---立即寻求帮助)
+
+</div>
+
 ## 关于本指南
 
 本指南涵盖了以下主要精神疾病：
