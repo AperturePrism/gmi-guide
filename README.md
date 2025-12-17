@@ -1,93 +1,85 @@
 # GMI - 精神疾病指南
 
-GMI (Mental Illness Guide) 是一个基于 MkDocs 构建的开源项目，旨在为公众提供一个全面、可靠且易于理解的精神疾病信息平台。我们希望通过系统化的知识整理和分享，提高公众对精神健康的认知，消除误解与偏见，并为有需要的人提供初步的指引和支持。
+GMI（Mental Illness Guide）是一个基于 MkDocs 与 `mkdocs-material` 构建的中文精神健康知识库。目标是为公众提供系统、可靠、易理解的精神疾病信息与就医指引，减少污名化，促进理解与支持。
 
-## ✨ 功能特点
-
-- **📚 详尽的疾病信息**：覆盖抑郁症、焦虑症、双向情感障碍、精神分裂症等多种常见精神疾病，详细介绍其定义、病因、症状和诊断标准。
-- **💊 多维度的治疗方案**：系统整理各类疾病的药物治疗、物理治疗和心理治疗方法，并提供相关资源链接。
-- **📝 丰富的学习资源**：提供专业的医学术语解释、评估工具介绍和真实的临床案例分析，帮助用户更深入地理解精神疾病。
-- **🌐 现代化的用户体验**：采用 `mkdocs-material` 主题，提供响应式设计、暗黑模式和强大的全文搜索功能。
+## ✨ 核心特性
+- 分组导航：在“疾病介绍”下按专题分组，信息更清晰易找
+  - 情绪障碍：抑郁、双相、躁狂、双相快速循环
+  - 焦虑障碍：总览、强迫（OCD）、PTSD、社交焦虑
+  - 神经发育障碍：ADHD、ASD
+  - 进食障碍：厌食、贪食、暴食
+  - 物质使用障碍、睡眠障碍
+  - 性别认同与跨性别：性别焦虑、跨性别支持与资源
+- 药物指南扩展：新增“药理分类与安全监测”，汇总 SSRIs/SNRIs、抗精神病药、心境稳定剂等的随访与风险提示
+- 页面可操作性：各专题均新增“就医路径与患者自助清单”
+- 现代体验：中文搜索、响应式、暗黑模式、导航与代码复制等增强特性
 
 ## 🚀 快速开始
-
 ### 环境要求
+- Python 3.11+（建议）
+- pip
 
-- Python 3.8+
-- Pip (Python 包管理器)
+### 安装依赖
+```bash
+pip install -r requirements.txt
+```
+如本地中文搜索报错，请安装/升级以下依赖：
+```bash
+pip install --upgrade "lunr[languages]" nltk scikit-learn pandas numpy
+```
 
-### 本地部署
-
-1. **克隆仓库**
-
-   ```bash
-   git clone https://github.com/Prism-lengjing/GMI.git
-   cd GMI
-   ```
-
-2. **安装依赖**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **启动本地服务器**
-
-   ```bash
-   mkdocs serve
-   ```
-
-   服务器启动后，在浏览器中访问 `http://127.0.0.1:8000` 即可查看网站。
+### 启动本地预览
+```bash
+mkdocs serve
+# 仅本机访问：http://127.0.0.1:8000/
+```
+若希望同一局域网多设备访问：
+```bash
+mkdocs serve -a 0.0.0.0:8000
+# 其他设备使用 http://<你的IPv4地址>:8000/
+# 如被阻止，请在 Windows 防火墙放行端口 8000 或允许 python.exe 网络访问
+```
+提示：部分环境会阻断 Google Fonts 加载，属非关键资源，页面仍可正常使用。
 
 ## 📂 项目结构
-
 ```
 GMI/
-├── .github/                # GitHub Actions 工作流配置
-│   └── workflows/
-│       └── deploy.yml      # 自动化部署脚本
-├── docs/                   # 网站所有 Markdown 文档
-│   ├── index.md            # 网站首页
-│   ├── medications/        # 各类疾病的药物治疗
-│   ├── treatment-methods/  # 各类疾病的治疗方法
-│   └── ...                 # 其他疾病和资源页面
-├── mkdocs.yml              # MkDocs 配置文件
-├── requirements.txt        # Python 依赖项
-└── README.md               # 项目说明
+├── .github/workflows/deploy.yml     # GitHub Pages 自动部署
+├── docs/                            # 所有 Markdown 内容
+│   ├── index.md                     # 首页与快速入口
+│   ├── emergency.md                 # 紧急帮助
+│   ├── anxiety/                     # 焦虑障碍（OCD/PTSD/社交焦虑等）
+│   ├── neurodevelopmental/          # 神经发育障碍（ADHD/ASD）
+│   ├── eating-disorders/            # 进食障碍（厌食/贪食/暴食）
+│   ├── substance-use/               # 物质使用障碍总览
+│   ├── sleep-disorders/             # 睡眠障碍总览
+│   ├── gender-identity/             # 性别焦虑与跨性别支持
+│   ├── medications/                 # 药物指南与药理分类索引
+│   ├── treatment-methods/           # 治疗方法分专题
+│   └── ...                          # 诊断标准、学习资源等
+├── mkdocs.yml                       # 站点配置与导航
+├── requirements.txt                 # Python 依赖
+└── README.md                        # 项目说明
 ```
 
+## ☁️ 部署
+推送到 `main` 或 `master` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages（见 `.github/workflows/deploy.yml`）。
+
 ## 🤝 贡献指南
+我们欢迎任何形式的贡献：补充页面、改进内容结构、纠错与术语优化等。
+1. Fork 仓库并创建分支：`git checkout -b feature/your-feature`
+2. 开发与预览：`mkdocs serve`
+3. 提交更改：`git commit -m "feat: your change"`
+4. 推送并创建 Pull Request
 
-我们欢迎任何形式的贡献！无论是修正错别字、补充内容，还是提交代码改进，都对我们意义重大。
+欢迎提出扩展建议：例如 BDD（躯体变形障碍）、恐慌障碍、广泛性焦虑、更多药物安全策略等。
 
-### 提交问题 (Issue)
-
-- 如果您发现了内容错误、功能缺陷或有任何改进建议，请通过 [Issues](https://github.com/your-username/GMI/issues) 提交。
-- 请提供清晰的标题和详细的描述，并附上截图（如果适用）。
-
-### 提交拉取请求 (Pull Request)
-
-1. **Fork 本仓库**
-2. **创建新的分支** (`git checkout -b feature/your-feature`)
-3. **进行修改并提交** (`git commit -m 'Add some feature'`)
-4. **推送到您的分支** (`git push origin feature/your-feature`)
-5. **创建 Pull Request**
-
-我们会在收到后尽快审查您的贡献。
-
-## ⚠️ 免责声明
-
-本指南所有内容仅供教育和信息参考，不能替代专业的医疗建议、诊断或治疗。如果您或您关心的人正面临心理健康问题，请务必咨询合格的医疗专业人员。
-
-### 紧急联系
-
-若您或他人面临紧急心理健康危机，请立即拨打以下热线：
-
-- **中国**：
-  - **全国统一心理援助热线电话号码**：12356
-- **紧急情况**：
-  - **医疗急救**：120
+## ⚠️ 免责声明与紧急联系
+- 本项目内容仅供教育与信息参考，不替代专业医疗建议、诊断或治疗。
+- 紧急联系人：
+  - 医疗急救：`120`
+  - 全国心理危机干预热线：`400-161-9995`
+  - 全国统一心理援助热线：`12356`
 
 ## 📄 许可证
-
-本项目采用 [MIT License](LICENSE) 开源。您可以自由地使用、修改和分发，但请务必保留原始的版权声明。
+本项目采用 MIT License 开源。请在使用与分发时保留原始版权声明。
