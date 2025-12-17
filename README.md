@@ -21,7 +21,7 @@ GMI (Mental Illness Guide) 是一个基于 MkDocs 构建的开源项目，旨在
 1. **克隆仓库**
 
    ```bash
-   git clone https://github.com/your-username/GMI.git
+   git clone https://github.com/Prism-lengjing/GMI.git
    cd GMI
    ```
 
