@@ -41,7 +41,22 @@ mkdocs serve -a 0.0.0.0:8000
 ```
 提示：部分环境会阻断 Google Fonts 加载，属非关键资源，页面仍可正常使用。
 
-## 📂 项目结构
+## � 命令速查（构建/测试/发布）
+- 本机预览（仅本机）: `mkdocs serve`
+- 局域网预览（同网段可访问）: `mkdocs serve -a 0.0.0.0:8000`
+- 构建静态站点: `mkdocs build`
+- 清理后重新构建: `mkdocs build --clean`
+- 严格模式（将警告视为错误）: `mkdocs build --strict`
+- 查看版本与诊断: `mkdocs --version`
+- 手动部署到 GitHub Pages（可选，Actions 已自动部署）: `mkdocs gh-deploy --force`
+- 预览已构建站点文件夹：打开 `site/index.html`
+
+### 常见问题与修复
+- 中文搜索报依赖错误：`pip install --upgrade "lunr[languages]" nltk scikit-learn pandas numpy`
+- 局域网无法访问：使用 `mkdocs serve -a 0.0.0.0:8000` 并在防火墙允许端口 `8000`
+- 日志提示 “no git logs”：为未提交文件提示，不影响构建；已配置时间回退，正常使用
+
+## � 项目结构
 ```
 GMI/
 ├── .github/workflows/deploy.yml     # GitHub Pages 自动部署
@@ -64,6 +79,34 @@ GMI/
 
 ## ☁️ 部署
 推送到 `main` 或 `master` 分支后，GitHub Actions 会自动构建并发布到 GitHub Pages（见 `.github/workflows/deploy.yml`）。
+
+### Cloudflare Pages 部署
+- 连接 GitHub 仓库（推荐）
+  - Build command: `pip install -r requirements.txt && mkdocs build`
+  - Output directory: `site`
+  - 环境：`Python 3.11`；如需中文搜索，请在构建镜像里安装：`pip install "lunr[languages]" nltk scikit-learn pandas numpy`
+- 本地命令发布（Wrangler）
+  1. 安装 Wrangler（需 Node.js/npm）
+     ```bash
+     npm install -g wrangler
+     ```
+  2. 构建静态站点
+     ```bash
+     mkdocs build --clean
+     ```
+  3. 创建 Pages 项目（仅首次）
+     ```bash
+     wrangler pages project create gmi-guide
+     ```
+  4. 发布到 Pages
+     ```bash
+     wrangler pages publish ./site --project-name gmi-guide
+     ```
+  5. 绑定自定义域名（可选）
+     ```bash
+     wrangler pages domain add gmi-guide <your-domain>
+     ```
+  - 若使用 API 令牌方式，需在环境中配置：`CLOUDFLARE_API_TOKEN` 与 `CLOUDFLARE_ACCOUNT_ID`
 
 ## 🤝 贡献指南
 我们欢迎任何形式的贡献：补充页面、改进内容结构、纠错与术语优化等。
