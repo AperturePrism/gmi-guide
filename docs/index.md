@@ -6,19 +6,19 @@
 
 <div class="grid cards" markdown>
 
--   :material-book-open-page-variant: **疾病介绍**  
+-   **疾病介绍**  
     常见精神疾病的症状与分级  
     [前往](depression.md)
 
--   :material-pill: **用药指导**  
+-   **用药指导**  
     药物分类、用法用量与安全监测  
     [前往](medications/index.md)
 
--   :material-hospital-building: **治疗方法**  
+-   **治疗方法**  
     心理治疗、物理治疗与综合管理  
     [前往](treatment-methods/index.md)
 
--   :material-alert-decagram: **紧急帮助**  
+-   **紧急帮助**  
     需要立即协助？查看紧急应对指南  
     [前往](#紧急情况---立即寻求帮助)
 

@@ -34,31 +34,50 @@ nav:
   - 首页: index.md
   - 紧急帮助: emergency.md
   - 疾病介绍:
-    - 情绪障碍:
+    - 常见精神疾病:
       - 抑郁障碍: depression.md
       - 双相障碍: bipolar.md
       - 躁狂发作: mania.md
       - 双相障碍快速循环: bipolar_rapid_cycling.md
-    - 焦虑障碍:
-      - 总览: anxiety.md
+      - 精神分裂症: schizophrenia.md
+      - 人格障碍: personality_disorder.md
+    - 焦虑与创伤相关障碍:
+      - 焦虑障碍总览: anxiety.md
+      - 恐慌障碍: panic.md
+      - 广泛性焦虑障碍: gad.md
       - 强迫障碍（OCD）: anxiety/ocd.md
       - 创伤后应激障碍（PTSD）: anxiety/ptsd.md
       - 社交焦虑障碍: anxiety/social_anxiety.md
+      - 创伤与精神健康: trauma.md
+    - 躯体形式与相关障碍:
+      - 躯体变形障碍: bdd.md
     - 神经发育障碍:
       - ADHD 注意缺陷多动障碍: neurodevelopmental/adhd.md
       - ASD 自闭症谱系障碍: neurodevelopmental/asd.md
-    - 进食障碍:
-      - 神经性厌食: eating-disorders/anorexia.md
-      - 神经性贪食: eating-disorders/bulimia.md
-      - 暴食障碍: eating-disorders/binge_eating.md
-    - 物质使用障碍:
-      - 总览: substance-use/index.md
-    - 睡眠障碍:
-      - 总览: sleep-disorders/index.md
+    - 儿童青少年精神健康:
+      - 总览: children-adolescents/index.md
+      - 抽动障碍: children-adolescents/tic-disorders.md
+    - 老年人精神健康:
+      - 总览: elderly/index.md
+      - 痴呆症: elderly/dementia.md
+      - 老年抑郁症: elderly/late-life-depression.md
     - 性别认同与跨性别:
       - 性别焦虑（Gender Dysphoria）: gender-identity/gender_dysphoria.md
       - 跨性别支持与资源（MTF/FTM）: gender-identity/trans_support.md
-  - 治疗方法:
+    - LGBTQ+ 精神健康:
+      - 总览: lgbtq/index.md
+      - 出柜与精神健康: lgbtq/coming-out.md
+      - LGBTQ+ 青少年精神健康: lgbtq/lgbtq-youth.md
+    - 其他精神障碍:
+      - 进食障碍:
+        - 神经性厌食: eating-disorders/anorexia.md
+        - 神经性贪食: eating-disorders/bulimia.md
+        - 暴食障碍: eating-disorders/binge_eating.md
+      - 物质使用障碍:
+        - 总览: substance-use/index.md
+      - 睡眠障碍:
+        - 总览: sleep-disorders/index.md
+  - 治疗与康复:
     - 治疗方法总览: treatment-methods/index.md
     - 抑郁症治疗: treatment-methods/depression.md
     - 焦虑症治疗: treatment-methods/anxiety.md
@@ -66,6 +85,9 @@ nav:
     - 双向情感障碍治疗: treatment-methods/bipolar.md
     - 人格障碍治疗: treatment-methods/personality_disorder.md
     - 精神分裂症治疗: treatment-methods/schizophrenia.md
+    - 心身医学:
+      - 总览: psychosomatic/index.md
+      - 慢性疾病与精神健康: psychosomatic/chronic-illness.md
   - 药物指南:
     - 药物分类总览: medications/index.md
     - 药理分类与安全监测: medications/pharmacology_index.md
@@ -75,11 +97,12 @@ nav:
     - 双向情感障碍用药: medications/bipolar.md
     - 人格障碍用药: medications/personality_disorder.md
     - 精神分裂症用药: medications/schizophrenia.md
-  - 诊断标准: diagnostic_criteria.md
-  - 治疗资源: treatment.md
-  - 学习资源:
-    - 医学术语: medical_terminology.md
+  - 诊断与评估:
+    - 诊断标准: diagnostic_criteria.md
     - 评估工具: assessment_tools.md
+  - 资源与支持:
+    - 治疗资源: treatment.md
+    - 医学术语: medical_terminology.md
     - 实际案例: practical_cases.md
 
 plugins:
