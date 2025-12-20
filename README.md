@@ -275,8 +275,8 @@ GMI/
 
 ## 📱 联系方式
 
-- **团队GitHub**：[点击跳转](https://github.com/Prism-lengjing)（替换为实际仓库地址）
-- **邮箱**：[binbim_promax@163.com](mailto:binbim_promax@163.com)（替换为实际邮箱）
+- **团队GitHub**：[点击跳转](https://github.com/Prism-lengjing)
+- **邮箱**：[binbim_promax@163.com](mailto:binbim_promax@163.com)
 
 ## 📅 更新日志
 
