@@ -144,6 +144,9 @@
 - **MDQ**：情绪障碍问卷
 - **HCL-32**：轻躁狂症状清单
 
+**在线问卷系统：**
+- **GMI 问卷系统**：[jiyu.reboots.top/scales](https://jiyu.reboots.top/scales) - 感谢 Linux Do 的 Reboot 佬为 GMI 提供了问卷系统
+
 ### 📞 专业求助热线
 
 **全国性热线：**
