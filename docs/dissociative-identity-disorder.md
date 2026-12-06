@@ -1,3 +1,11 @@
+---
+title: 解离性身份障碍（DID）
+tags:
+  - 解离障碍
+  - DID
+  - 创伤
+---
+
 # 解离性身份障碍 (Dissociative Identity Disorder, DID)
 
 解离性身份障碍，以前被称为多重人格障碍，是一种复杂的心理疾病，其特征是在同一个人身上存在两个或多个不同的身份状态或人格状态。这种疾病通常与严重的童年创伤有关，是心理防御机制的极端表现。
@@ -208,7 +216,7 @@
 
 ## 治疗方法
 
-> 💡 **详细治疗指南**：查看 **[人格分裂治疗方案](treatment-methods/personality_disorder.md)** 获取更全面的治疗策略和方法
+> 💡 **详细治疗指南**：查看 **[解离性身份障碍治疗方案](treatment-methods/dissociative-identity-disorder.md)** 获取更全面的治疗策略和方法
 
 ### 心理治疗（主要治疗方法）
 
@@ -476,8 +484,8 @@
 ## 相关资源
 
 ### 治疗指南
-- **[人格分裂治疗方案](treatment-methods/personality_disorder.md)** - 详细的治疗方法和策略
-- **[人格分裂用药指导](medications/personality_disorder.md)** - 专业的药物治疗指南
+- **[解离性身份障碍治疗方案](treatment-methods/dissociative-identity-disorder.md)** - 详细的治疗方法和策略
+- **[解离性身份障碍用药指导](medications/dissociative-identity-disorder.md)** - 专业的药物治疗指南
 - **[治疗方法总览](treatment-methods/index.md)** - 了解各种治疗方法
 - **[药物分类总览](medications/index.md)** - 精神科药物分类和指南
 
@@ -487,3 +495,12 @@
 ---
 
 *解离性身份障碍是一种复杂但可以治疗的疾病。通过专业的创伤知情治疗、耐心和支持，患者可以实现康复和整合。理解和同情是康复过程中最重要的因素。*
+
+---
+
+!!! note "本页信息来源"
+    - DSM-5-TR（APA, 2022）「解离障碍」章节；ICD-11 第 6 章（6B64 解离性身份障碍）
+    - ISSTD《成人解离性身份障碍治疗指南》（第三版）
+    - 《中国创伤后应激障碍防治指南（2024 版）》（创伤相关共病部分）
+
+    完整来源与更新记录见 [参考来源与更新记录](references.md)。
