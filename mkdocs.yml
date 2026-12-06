@@ -150,6 +150,11 @@ nav:
     - 案例与实用指导: practical_cases.md
     - 参考来源与更新记录: references.md
 
+# 内部维护文档：参与版本控制，但不发布到站点
+exclude_docs: |
+  _internal/
+  _internal/**
+
 plugins:
   - search:
       lang:
