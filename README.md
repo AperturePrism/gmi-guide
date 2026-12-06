@@ -198,14 +198,14 @@ GMI/
 
 | 范围 | 许可 | 完整条款 |
 |---|---|---|
-| **代码与配置**（CI、构建脚本、样式、配置） | [MIT](https://opensource.org/licenses/MIT) | [LICENSE-CODE](LICENSE-CODE) |
+| **代码与配置**（CI、构建脚本、样式、配置） | [MIT](https://opensource.org/licenses/MIT) | [LICENSE](LICENSE) |
 | **文字内容**（`docs/` 下的正文与图表） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) | [LICENSE-CONTENT](LICENSE-CONTENT) |
 
 **代码随便用**——包括商业用途，保留版权声明即可。
 **文字内容可自由分享与改编**——但须署名、非商业性使用、以相同方式共享。
 
 > 分成两个文件是为了让 GitHub 能正确识别代码部分的 MIT 许可（单文件混合许可会被识别为 "Other"）。
-> 总览见 [LICENSE](LICENSE)。
+> 详见 [LICENSE-NOTICE.md](LICENSE-NOTICE.md)。
 
 ### 第三方内容
 

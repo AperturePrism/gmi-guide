@@ -1,50 +1,21 @@
-GMI — 许可说明 / License
-========================
+MIT License
 
 Copyright (c) 2025-2026 光圈棱镜团队 (Aperture Prism)
 
-本项目采用「双许可」：代码与内容分别适用不同的许可协议。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-快速指引
---------
-
-| 你要使用的部分 | 适用许可 | 完整条款 |
-|---|---|---|
-| **代码与配置**（CI、构建脚本、样式、配置文件） | MIT | [LICENSE-CODE](LICENSE-CODE) |
-| **文字内容**（`docs/` 下的正文与图表） | CC BY-NC-SA 4.0 | [LICENSE-CONTENT](LICENSE-CONTENT) |
-
-简言之：
-
-- **代码随便用** —— 包括商业用途，保留版权声明即可
-- **文字内容可自由分享与改编** —— 但须署名、非商业性使用、以相同方式共享
-
-
-为什么分成两个文件
-------------------
-
-GitHub 的许可证识别依赖标准的 SPDX 协议文本。把两种许可写进同一个
-`LICENSE` 文件会导致 GitHub 无法识别（显示为 "Other"）。
-
-拆成 `LICENSE-CODE`（MIT 全文，标准格式）与 `LICENSE-CONTENT`
-（CC BY-NC-SA 4.0）后，GitHub 侧栏能正确标注代码部分的 MIT 许可，
-同时读者可以清楚看到内容部分的许可另行适用。
-
-
-第三方内容
-----------
-
-本仓库包含少量第三方内容，其许可与本项目无关，详见
-[LICENSE-CONTENT 第五节](LICENSE-CONTENT)：
-
-- `docs/downloads/` 下的量表文件 —— 依原量表许可（PHQ-9/GAD-7 无需授权，
-  PCL-5 属公有领域）
-- 对 MtF.wiki / FtM.wiki（CC BY-SA 4.0）仅作外链，不摘录正文
-
-
-免责声明
---------
-
-本项目是科普知识库，不是医疗服务，不能替代专业诊断与治疗。
-详见 [docs/references.md](docs/references.md) 与
-[docs/index.md](docs/index.md) 中的免责声明。
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
