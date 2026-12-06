@@ -1,0 +1,70 @@
+/* GMI 自定义样式 —— 保持克制，避免动效干扰阅读 */
+
+:root {
+  --gmi-crisis-bg: #fff3f3;
+  --gmi-crisis-border: #e57373;
+  --gmi-lead-color: #455a64;
+}
+
+[data-md-color-scheme="slate"] {
+  --gmi-crisis-bg: #3b1f1f;
+  --gmi-crisis-border: #ef5350;
+  --gmi-lead-color: #b0bec5;
+}
+
+/* 首页导语 */
+.gmi-lead {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--gmi-lead-color);
+  max-width: 62ch;
+  margin: 1rem 0 1.5rem;
+}
+
+/* 危机求助卡片：首页最显眼的位置 */
+.gmi-crisis {
+  background: var(--gmi-crisis-bg);
+  border-left: 4px solid var(--gmi-crisis-border);
+  border-radius: 4px;
+  padding: 0.9rem 1.1rem;
+  margin: 0.8rem 0;
+  line-height: 2;
+}
+
+.gmi-crisis small {
+  display: block;
+  opacity: 0.75;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+/* 卡片网格在窄屏下保持单列 */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .grid.cards > ul > li {
+    margin-bottom: 0.6rem;
+  }
+}
+
+/* 表格横向滚动，避免移动端撑破布局 */
+.md-typeset__table {
+  overflow-x: auto;
+}
+
+/* 标题里的代码不要变成大号等宽 */
+.md-typeset h2 code,
+.md-typeset h3 code {
+  font-size: 0.85em;
+}
+
+/* 打印时隐藏导航与按钮 */
+@media print {
+  .md-header,
+  .md-sidebar,
+  .md-footer,
+  .md-button {
+    display: none !important;
+  }
+  .md-content {
+    max-width: 100%;
+  }
+}

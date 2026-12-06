@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="GMI">
+  <rect width="32" height="32" rx="7" fill="#1a237e"/>
+  <path d="M8 24 L13 9 L18 24 Z" fill="none" stroke="#7986cb" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M18 24 L22.5 14 L27 24 Z" fill="none" stroke="#4db6ac" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

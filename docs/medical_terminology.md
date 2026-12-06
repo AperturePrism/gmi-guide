@@ -1,12 +1,42 @@
+---
+title: 医学术语
+tags:
+  - 术语
+  - 参考
+---
+
 # 精神医学术语词汇表
 
-本页面提供精神医学领域常用术语的详细解释，帮助患者、家属和医学生更好地理解专业概念。
+本页解释精神医学常用术语，帮助患者、家属和医学生看懂病历、检查单与医生的话。
 
 !!! info "相关资源"
-    - 📖 **[治疗方法总览](treatment-methods/index.md)**：了解各种治疗方法的专业术语
-    - 💊 **[药物治疗指南](medications/index.md)**：药理学相关术语解释
-    - 📋 **[评估工具](assessment_tools.md)**：心理测量学术语
-    - 🏥 **[诊断标准](diagnostic_criteria.md)**：诊断学术语
+    - 📖 [治疗方法总览](treatment-methods/index.md)
+    - 💊 [药物指南](medications/index.md)
+    - 📋 [评估工具](assessment_tools.md)
+    - 🏥 [诊断标准](diagnostic_criteria.md)
+
+## 最容易混淆的几组词
+
+看精神科时最容易被搞混的，先集中澄清：
+
+| 术语 A | 术语 B | 区别 |
+|---|---|---|
+| **人格障碍**（Personality Disorder） | **解离性身份障碍**（DID） | 前者是持久的人格模式异常；后者是身份/记忆的解离，属解离障碍。**「人格分裂」是 DID 的俗称，不是人格障碍** |
+| **强迫症**（OCD） | **强迫型人格障碍**（OCPD） | OCD 自我不协调、伴随痛苦；OCPD 自我协调、把高标准当作正确生活方式 |
+| **双相障碍** | **双相情感障碍** | 同一概念的两种译法，规范用「双相障碍」 |
+| **惊恐障碍** | **惊恐发作** | 前者是诊断；后者是症状，可见于多种障碍 |
+| **精神分裂症** | **解离性身份障碍** | 中文里「精神分裂」常被误用为「多重人格」，这是错的 |
+| **妄想** | **强迫思维** | 妄想是坚信不疑且不符现实；强迫思维是患者知道不合理但控制不住 |
+| **双相 II 型** | **环性心境障碍** | 前者有明确的轻躁狂+抑郁发作；后者是 ≥2 年的亚阈值波动 |
+| **抑郁**（情绪） | **抑郁症**（障碍） | 前者是正常情绪；后者是需要治疗的精神障碍 |
+
+!!! warning "关于「精神分裂」这个词"
+    在日常中文里，「精神分裂」常被用来描述「人格分裂/多重人格」——**这是错误的**。
+
+    - **精神分裂症（Schizophrenia）**：以幻觉、妄想、思维紊乱、阴性症状为特征
+    - **解离性身份障碍（DID）**：以身份转换与记忆空白为特征
+
+    两者是完全不同的疾病。误用会加重两类患者的污名。
 
 ## A-C
 
@@ -218,11 +248,16 @@
 
 ### 人格障碍 (Personality Disorder)
 **定义**：持久的、广泛的、不灵活的人格模式，导致显著痛苦或功能损害。
-**分类**（DSM-5）：
-- **A群**：偏执型、分裂样型、分裂型
-- **B群**：反社会型、边缘型、表演型、自恋型
-- **C群**：回避型、依赖型、强迫型
-**特点**：通常始于青少年期或成年早期，相对稳定
+**DSM-5-TR 分类**：
+- **A 群**（古怪/奇异型）：偏执型、分裂样型、分裂型
+- **B 群**（戏剧化/情绪化型）：反社会型、边缘型、表演型、自恋型
+- **C 群**（焦虑/恐惧型）：回避型、依赖型、强迫型
+
+**ICD-11 改法**：取消类型分类，改为「人格障碍（轻/中/重）+ 特质标注（负性情感、疏离、对抗、脱抑制、强迫性）」，可标注「边缘型模式」。
+
+**特点**：通常始于青少年晚期或成年早期，相对稳定，自我协调（患者常认为「这就是我的性格」）
+
+详见 [人格障碍总览](personality-disorders/index.md)。
 
 ### 认知功能 (Cognitive Function)
 **定义**：大脑处理信息的能力，包括多个方面。
@@ -352,16 +387,16 @@
 | BPD | Borderline Personality Disorder | 边缘性人格障碍 |
 | CBT | Cognitive Behavioral Therapy | 认知行为疗法 |
 | DBT | Dialectical Behavior Therapy | 辩证行为疗法 |
-| DSM-5 | Diagnostic and Statistical Manual of Mental Disorders, 5th Edition | 精神疾病诊断与统计手册第5版 |
+| DSM-5-TR | Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision | 精神疾病诊断与统计手册第五版·文本修订版（2022，现行） |
 | ECT | Electroconvulsive Therapy | 电休克治疗 |
 | EMDR | Eye Movement Desensitization and Reprocessing | 眼动脱敏与再加工疗法 |
 | GAD | Generalized Anxiety Disorder | 广泛性焦虑障碍 |
-| ICD-11 | International Classification of Diseases, 11th Revision | 国际疾病分类第11版 |
+| ICD-11 | International Classification of Diseases, 11th Revision | 国际疾病分类第 11 版（2022-01-01 生效） |
 | IPT | Interpersonal Therapy | 人际关系疗法 |
 | MBCT | Mindfulness-Based Cognitive Therapy | 正念认知疗法 |
 | MBSR | Mindfulness-Based Stress Reduction | 正念减压疗法 |
 | MDD | Major Depressive Disorder | 重度抑郁障碍 |
-| OCD | Obsessive-Compulsive Disorder | 强迫症 |
+| OCD | Obsessive-Compulsive Disorder | 强迫障碍 |
 | PTSD | Post-Traumatic Stress Disorder | 创伤后应激障碍 |
 | RCT | Randomized Controlled Trial | 随机对照试验 |
 | SNRI | Serotonin-Norepinephrine Reuptake Inhibitor | 5-羟色胺去甲肾上腺素再摄取抑制剂 |
@@ -379,3 +414,10 @@
 
 !!! info "持续更新"
     本词汇表会根据医学发展和用户反馈持续更新。如果您发现遗漏的重要术语或需要补充的内容，欢迎反馈。
+
+---
+
+!!! note "本页信息来源"
+    术语定义参考 DSM-5-TR（APA, 2022）、ICD-11 第 6 章（WHO）、ICD-10 第 V 章与中国现行临床教材。
+
+    完整来源与更新记录见 [参考来源与更新记录](references.md)。
