@@ -16,7 +16,7 @@ GMI 是一个**精神健康科普知识库**，不是医疗服务，也不是危
 - 拨打 **`120`**（有生命危险时）
 - 前往就近医院**精神科或急诊科**
 
-详见 [紧急帮助](https://gmi-guide.vercel.app/emergency/)。
+详见 [紧急帮助](https://gmi.aprism.top/emergency/)。
 
 ## 报告安全问题
 

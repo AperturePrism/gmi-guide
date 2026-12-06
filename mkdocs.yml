@@ -3,7 +3,7 @@ site_description: 面向公众的中文精神健康知识库——基于 DSM-5-T
 site_author: 光圈棱镜团队
 
 # 发布到 GitHub Pages 后请把下面三行改成实际地址（形如 <org>/<repo>）
-site_url: https://gmi-guide.vercel.app/
+site_url: https://gmi.aprism.top/
 # 仓库地址待确认后替换（GitHub 组织名与仓库名）
 repo_url: https://github.com/AperturePrism/gmi-guide
 repo_name: AperturePrism/gmi-guide

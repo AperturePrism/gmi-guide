@@ -11,7 +11,7 @@
 [![许可: MIT](https://img.shields.io/badge/代码-MIT-blue.svg)](LICENSE)
 [![MkDocs](https://img.shields.io/badge/MkDocs-Material-indigo.svg)](https://squidfunk.github.io/mkdocs-material/)
 
-[在线阅读](https://gmi-guide.vercel.app/) · [贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [待办事项](TODO.md) · [报告问题](https://github.com/AperturePrism/gmi-guide/issues)
+[在线阅读](https://gmi.aprism.top/) · [贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [待办事项](TODO.md) · [报告问题](https://github.com/AperturePrism/gmi-guide/issues)
 
 </div>
 
@@ -29,7 +29,7 @@
 | **`120`** | 医疗急救 |
 | **`110`** | 警察（有即时危险时） |
 
-详见 [紧急帮助](https://gmi-guide.vercel.app/emergency/)。
+详见 [紧急帮助](https://gmi.aprism.top/emergency/)。
 
 ---
 
@@ -188,7 +188,7 @@ GMI/
 
 本站内容以编写时公开发布的证据为准。医学知识持续更新——**具体临床决策请以最新指南与医生意见为准。**
 
-主要依据版本见 [参考来源与更新记录](https://gmi-guide.vercel.app/references/)。
+主要依据版本见 [参考来源与更新记录](https://gmi.aprism.top/references/)。
 
 ---
 
