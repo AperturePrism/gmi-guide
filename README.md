@@ -194,14 +194,30 @@ GMI/
 
 ## 许可
 
-本项目采用**双许可**：
+本项目采用**双许可**，代码与内容分别适用不同协议：
 
-| 范围 | 许可 |
+| 范围 | 许可 | 完整条款 |
+|---|---|---|
+| **代码与配置**（CI、构建脚本、样式、配置） | [MIT](https://opensource.org/licenses/MIT) | [LICENSE-CODE](LICENSE-CODE) |
+| **文字内容**（`docs/` 下的正文与图表） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) | [LICENSE-CONTENT](LICENSE-CONTENT) |
+
+**代码随便用**——包括商业用途，保留版权声明即可。
+**文字内容可自由分享与改编**——但须署名、非商业性使用、以相同方式共享。
+
+> 分成两个文件是为了让 GitHub 能正确识别代码部分的 MIT 许可（单文件混合许可会被识别为 "Other"）。
+> 总览见 [LICENSE](LICENSE)。
+
+### 第三方内容
+
+`docs/downloads/` 下的量表文件依原量表许可分发，与本项目许可无关：
+
+| 量表 | 许可依据 |
 |---|---|
-| **文字内容**（`docs/` 下的 Markdown 正文、图表） | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) |
-| **代码与配置**（构建脚本、CI、样式、配置） | [MIT](https://opensource.org/licenses/MIT) |
+| PHQ-9、GAD-7 | 官方声明无需授权即可复制、翻译、分发 |
+| PCL-5 | 美国 VA 官方声明属公有领域，不受版权保护 |
 
-详见 [LICENSE](LICENSE)。
+对 [MtF.wiki](https://mtf.wiki/zh-cn/docs) / [FtM.wiki](https://ftm.wiki/zh-cn/)（CC BY-SA 4.0）仅作外链，不摘录正文。
+详见 [LICENSE-CONTENT 第五节](LICENSE-CONTENT)。
 
 ---
 

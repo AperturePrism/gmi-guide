@@ -1,101 +1,50 @@
 GMI — 许可说明 / License
 ========================
 
-本项目采用「双许可」：代码与内容分别适用不同的许可协议。
-
 Copyright (c) 2025-2026 光圈棱镜团队 (Aperture Prism)
 
-
-一、代码与配置 —— MIT License
-------------------------------
-
-适用于本仓库中的代码、构建配置、样式表与模板文件，包括但不限于：
-  - .github/ 下的全部文件
-  - mkdocs.yml、requirements.txt、vercel.json
-  - docs/assets/ 下的 CSS 与 SVG
-  - 任何脚本文件
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+本项目采用「双许可」：代码与内容分别适用不同的许可协议。
 
 
-二、文字内容 —— CC BY-NC-SA 4.0
---------------------------------
+快速指引
+--------
 
-适用于 docs/ 下的全部 Markdown 正文、图表与配套说明文字。
+| 你要使用的部分 | 适用许可 | 完整条款 |
+|---|---|---|
+| **代码与配置**（CI、构建脚本、样式、配置文件） | MIT | [LICENSE-CODE](LICENSE-CODE) |
+| **文字内容**（`docs/` 下的正文与图表） | CC BY-NC-SA 4.0 | [LICENSE-CONTENT](LICENSE-CONTENT) |
 
-本项目文字内容采用「知识共享 署名—非商业性使用—相同方式共享 4.0 国际」
-许可协议（Creative Commons Attribution-NonCommercial-ShareAlike 4.0
-International, CC BY-NC-SA 4.0）。
+简言之：
 
-你可以自由地：
-  - 共享 — 以任何媒介或格式复制、发行本作品
-  - 演绎 — 修改、转换或以本作品为基础进行创作
-
-惟须遵守下列条件：
-  - 署名 — 必须给出适当的署名，提供指向本许可协议的链接，并说明是否
-    作出了修改。你可以以任何合理的方式来署名，但不得以任何方式暗示
-    许可人为你或你的使用背书。
-  - 非商业性使用 — 不得将本作品用于商业目的。
-  - 相同方式共享 — 若你修改、转换或以本作品为基础进行创作，你必须以
-    与原始作品相同的许可协议分发你的贡献。
-
-  - 不得增加额外限制 — 你不得适用法律术语或技术措施，从而在法律上
-    限制他人做许可协议允许的事情。
-
-许可协议全文：
-  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-Hans
-
-人性化摘要（仅供参考，不具法律效力）：
-  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
+- **代码随便用** —— 包括商业用途，保留版权声明即可
+- **文字内容可自由分享与改编** —— 但须署名、非商业性使用、以相同方式共享
 
 
-三、第三方内容
---------------
+为什么分成两个文件
+------------------
 
-【量表文件】
+GitHub 的许可证识别依赖标准的 SPDX 协议文本。把两种许可写进同一个
+`LICENSE` 文件会导致 GitHub 无法识别（显示为 "Other"）。
 
-docs/downloads/ 下的量表文件依原量表许可分发，与上述两项许可无关：
-
-  - PHQ-9、GAD-7：官方声明无需授权即可复制、翻译、展示或分发
-  - PCL-5：由美国 VA 国家 PTSD 中心开发，属公有领域（public domain），
-    不受版权保护
-
-每个文件的页脚均注明其来源与许可依据。受版权保护而未收录的量表
-（Y-BOCS、PANSS、HAM-D/A、MDQ、AUDIT、LSAS、SPIN、EPDS、MADRS 等）
-仅作文字介绍并指向正规获取途径。
-
-【外部 wiki】
-
-本站对 MtF.wiki 与 FtM.wiki（均以 CC BY-SA 4.0 发布）仅提供外链
-与栏目导航，不摘录、不改写其正文。CC BY-SA 4.0 与本站内容所用的
-CC BY-NC-SA 4.0 在 Creative Commons 官方定义下不兼容，因此不作
-内容层面的复用。
-
-本项目引用的指南名称、诊断标准条目、药物通用名等属公有领域或
-合理使用范畴。引用他人图表或文字时，已在相应页面注明出处。
-
-如你认为本项目内容侵犯了你的权利，请联系 gmi@aprism.top，
-我们将在核实后立即处理。
+拆成 `LICENSE-CODE`（MIT 全文，标准格式）与 `LICENSE-CONTENT`
+（CC BY-NC-SA 4.0）后，GitHub 侧栏能正确标注代码部分的 MIT 许可，
+同时读者可以清楚看到内容部分的许可另行适用。
 
 
-四、免责声明
-------------
+第三方内容
+----------
+
+本仓库包含少量第三方内容，其许可与本项目无关，详见
+[LICENSE-CONTENT 第五节](LICENSE-CONTENT)：
+
+- `docs/downloads/` 下的量表文件 —— 依原量表许可（PHQ-9/GAD-7 无需授权，
+  PCL-5 属公有领域）
+- 对 MtF.wiki / FtM.wiki（CC BY-SA 4.0）仅作外链，不摘录正文
+
+
+免责声明
+--------
 
 本项目是科普知识库，不是医疗服务，不能替代专业诊断与治疗。
-详见 docs/references.md 与 docs/index.md 中的免责声明。
+详见 [docs/references.md](docs/references.md) 与
+[docs/index.md](docs/index.md) 中的免责声明。
