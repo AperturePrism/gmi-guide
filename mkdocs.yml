@@ -1,16 +1,40 @@
-site_name: GMI-精神疾病指南
+site_name: GMI · 精神疾病指南
+site_description: 面向公众的中文精神健康知识库——基于 DSM-5-TR 与 ICD-11，覆盖疾病识别、诊断标准、治疗与用药、评估工具与求助资源。
+site_author: 光圈棱镜团队
+
+# 发布到 GitHub Pages 后请把下面三行改成实际地址（形如 <org>/<repo>）
+site_url: https://gmi-guide.vercel.app/
+# 仓库地址待确认后替换（GitHub 组织名与仓库名）
+repo_url: https://github.com/AperturePrism/gmi-guide
+repo_name: AperturePrism/gmi-guide
+edit_uri: edit/main/docs/
+
+copyright: |
+  内容采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh">CC BY-NC-SA 4.0</a> 许可，
+  代码采用 <a href="https://opensource.org/licenses/MIT">MIT</a> 许可。<br>
+  本站仅供教育与信息参考，<strong>不能替代专业医疗诊断与治疗</strong>。
+
+extra_css:
+  - assets/extra.css
+
+extra_javascript:
+  - assets/mermaid-init.js
 
 theme:
   name: material
   language: zh
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
   palette:
-    - scheme: default
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
       primary: indigo
       accent: indigo
       toggle:
         icon: material/weather-night
         name: 切换夜间模式
-    - scheme: slate
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
       primary: indigo
       accent: indigo
       toggle:
@@ -24,39 +48,62 @@ theme:
     - navigation.indexes
     - navigation.footer
     - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - toc.follow
     - toc.integrate
     - search.highlight
     - search.share
+    - search.suggest
     - content.code.copy
     - content.tabs.link
+    - content.action.edit
+    - announce.dismiss
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/AperturePrism
+      name: 光圈棱镜团队
+    - icon: fontawesome/solid/envelope
+      link: mailto:gmi@aprism.top
+      name: 联系我们
 
 nav:
   - 首页: index.md
   - 紧急帮助: emergency.md
   - 疾病介绍:
-    - 常见精神疾病:
+    - 情绪障碍:
       - 抑郁障碍: depression.md
       - 双相障碍: bipolar.md
       - 躁狂发作: mania.md
       - 双相障碍快速循环: bipolar_rapid_cycling.md
+    - 精神病性障碍:
       - 精神分裂症: schizophrenia.md
-      - 人格障碍: personality_disorder.md
     - 焦虑与创伤相关障碍:
       - 焦虑障碍总览: anxiety.md
-      - 恐慌障碍: panic.md
+      - 惊恐障碍: panic.md
       - 广泛性焦虑障碍: gad.md
       - 强迫障碍（OCD）: anxiety/ocd.md
       - 创伤后应激障碍（PTSD）: anxiety/ptsd.md
       - 社交焦虑障碍: anxiety/social_anxiety.md
       - 创伤与精神健康: trauma.md
-    - 躯体形式与相关障碍:
+    - 人格与解离障碍:
+      - 人格障碍总览: personality-disorders/index.md
+      - 解离性身份障碍（DID）: dissociative-identity-disorder.md
+    - 躯体相关障碍:
       - 躯体变形障碍: bdd.md
+      - 心身医学总览: psychosomatic/index.md
+      - 慢性疾病与精神健康: psychosomatic/chronic-illness.md
     - 神经发育障碍:
       - ADHD 注意缺陷多动障碍: neurodevelopmental/adhd.md
       - ASD 自闭症谱系障碍: neurodevelopmental/asd.md
     - 儿童青少年精神健康:
       - 总览: children-adolescents/index.md
       - 抽动障碍: children-adolescents/tic-disorders.md
+    - 孕产期精神健康:
+      - 总览: pregnancy-postpartum/index.md
     - 老年人精神健康:
       - 总览: elderly/index.md
       - 痴呆症: elderly/dementia.md
@@ -68,50 +115,53 @@ nav:
       - 总览: lgbtq/index.md
       - 出柜与精神健康: lgbtq/coming-out.md
       - LGBTQ+ 青少年精神健康: lgbtq/lgbtq-youth.md
-    - 其他精神障碍:
-      - 进食障碍:
-        - 神经性厌食: eating-disorders/anorexia.md
-        - 神经性贪食: eating-disorders/bulimia.md
-        - 暴食障碍: eating-disorders/binge_eating.md
-      - 物质使用障碍:
-        - 总览: substance-use/index.md
-      - 睡眠障碍:
-        - 总览: sleep-disorders/index.md
+    - 进食障碍:
+      - 神经性厌食: eating-disorders/anorexia.md
+      - 神经性贪食: eating-disorders/bulimia.md
+      - 暴食障碍: eating-disorders/binge_eating.md
+    - 物质使用障碍:
+      - 总览: substance-use/index.md
+    - 睡眠障碍:
+      - 总览: sleep-disorders/index.md
   - 治疗与康复:
     - 治疗方法总览: treatment-methods/index.md
     - 抑郁症治疗: treatment-methods/depression.md
     - 焦虑症治疗: treatment-methods/anxiety.md
     - 躁狂症治疗: treatment-methods/mania.md
-    - 双向情感障碍治疗: treatment-methods/bipolar.md
-    - 人格障碍治疗: treatment-methods/personality_disorder.md
+    - 双相障碍治疗: treatment-methods/bipolar.md
     - 精神分裂症治疗: treatment-methods/schizophrenia.md
-    - 心身医学:
-      - 总览: psychosomatic/index.md
-      - 慢性疾病与精神健康: psychosomatic/chronic-illness.md
+    - 解离性身份障碍治疗: treatment-methods/dissociative-identity-disorder.md
   - 药物指南:
     - 药物分类总览: medications/index.md
     - 药理分类与安全监测: medications/pharmacology_index.md
     - 抑郁症用药: medications/depression.md
     - 焦虑症用药: medications/anxiety.md
     - 躁狂症用药: medications/mania.md
-    - 双向情感障碍用药: medications/bipolar.md
-    - 人格障碍用药: medications/personality_disorder.md
+    - 双相障碍用药: medications/bipolar.md
     - 精神分裂症用药: medications/schizophrenia.md
+    - 解离性身份障碍用药: medications/dissociative-identity-disorder.md
   - 诊断与评估:
     - 诊断标准: diagnostic_criteria.md
     - 评估工具: assessment_tools.md
+    - 量表下载: scales.md
   - 资源与支持:
-    - 治疗资源: treatment.md
+    - 求助与就医: treatment.md
     - 医学术语: medical_terminology.md
-    - 实际案例: practical_cases.md
+    - 案例与实用指导: practical_cases.md
+    - 参考来源与更新记录: references.md
 
 plugins:
-  - search
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s​\-]'
   - tags
   - git-revision-date-localized:
       enable_creation_date: true
       fallback_to_build_date: true
       locale: zh
+      type: date
 
 markdown_extensions:
   - admonition
@@ -121,12 +171,23 @@ markdown_extensions:
   - tables
   - attr_list
   - md_in_html
+  - sane_lists
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.highlight:
       anchor_linenums: true
-  - pymdownx.emoji
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.tasklist:
       custom_checkbox: true
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.smartsymbols

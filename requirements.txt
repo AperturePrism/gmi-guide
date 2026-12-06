@@ -1,4 +1,11 @@
-mkdocs==1.5.3
-mkdocs-material==9.5.10
-pymdown-extensions==10.8
-mkdocs-git-revision-date-localized-plugin==1.1.0
+# 构建依赖（Python 3.11+）
+# 固定到次版本，避免上游破坏性变更导致构建突然失败
+mkdocs==1.6.1
+mkdocs-material==9.8.2
+pymdown-extensions==13.1.2
+mkdocs-git-revision-date-localized-plugin==1.7.4
+
+# 中文搜索分词所需（mkdocs-material 的 search 插件依赖 lunr 语言包）
+# 若本地中文搜索报 "no such language" 类错误，执行：
+#   pip install --upgrade "lunr[languages]"
+lunr[languages]==0.7.0

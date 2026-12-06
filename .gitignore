@@ -1,0 +1,43 @@
+# ---- 构建产物 ----
+site/
+.vercel/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+
+# ---- IDE / 本地工具 ----
+.trae/
+
+# ---- 编辑器 / 操作系统 ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- 本地环境与密钥 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 工具缓存 ----
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.vercel
+.env*
